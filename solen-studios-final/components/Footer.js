@@ -1,0 +1,1 @@
+export default function Footer(){ return (<footer className="footer">© 2025 Solen Studios | Created by Raj Khalasi</footer>) }
